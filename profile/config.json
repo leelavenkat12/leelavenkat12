@@ -1,0 +1,88 @@
+{
+  "username": "leelavenkat12",
+  "name": "LEELA",
+  "role": "Full Stack Developer",
+  "location": "JavaScript \u00b7 C++ \u00b7 React \u00b7 Node.js",
+  "about": [
+    {
+      "msg": "feat: Building full-stack apps with React and Node.js",
+      "date": "now"
+    },
+    {
+      "msg": "feat: Daily LeetCode practice in DSA_GRIND",
+      "date": "since April"
+    },
+    {
+      "msg": "chore: Learning PostgreSQL and Prisma ORM",
+      "date": "learning"
+    },
+    {
+      "msg": "chore: Exploring n8n; familiar with Python",
+      "date": "exploring"
+    }
+  ],
+  "stack": [
+    "JavaScript",
+    "C++",
+    "Python",
+    "HTML5",
+    "CSS",
+    "React",
+    "Tailwind CSS",
+    "Bootstrap",
+    "Node.js",
+    "Express",
+    "REST API",
+    "Authentication",
+    "MongoDB",
+    "MySQL",
+    "PostgreSQL",
+    "Prisma",
+    "Git",
+    "GitHub",
+    "VS Code",
+    "Postman",
+    "DSA",
+    "n8n"
+  ],
+  "projects": [
+    {
+      "name": "EditFlow-AI",
+      "url": "https://github.com/leelavenkat12/EditFlow-AI",
+      "desc": "AI-native video creation and editing platform.",
+      "language": "AI",
+      "tags": [
+        "Video",
+        "Editing"
+      ]
+    },
+    {
+      "name": "DSA_GRIND",
+      "url": "https://github.com/leelavenkat12/DSA_GRIND",
+      "desc": "My LeetCode solutions, built up through regular practice.",
+      "language": "DSA",
+      "tags": [
+        "LeetCode",
+        "Algorithms"
+      ]
+    },
+    {
+      "name": "MLH_TEAM",
+      "url": "https://github.com/leelavenkat12/MLH_TEAM",
+      "desc": "Team project repository.",
+      "language": "Team",
+      "tags": [
+        "Collaboration"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@leelavenkat12",
+      "url": "https://github.com/leelavenkat12",
+      "icon": "siGithub"
+    }
+  ],
+  "avatar": "profile/avatar.jpg"
+}
