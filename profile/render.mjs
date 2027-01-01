@@ -24,8 +24,8 @@ const SAMPLE = !data;
 
 // ------------------------------------------------------------------ theme
 const THEMES = {
-  light: { bg: '#FBF3EC', bd: '#EAD3CC', tx: '#1E0B0C', t2: '#7A5E5A', stops: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'] },
-  dark: { bg: '#140A0B', bd: '#2E1A1C', tx: '#FBF3EC', t2: '#A98F8B', stops: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'] }
+  light: { bg: '#F3F7FD', bd: '#CFDDF2', tx: '#0B1526', t2: '#556887', stops: ['#E0EAF8', '#BBD3F8', '#78A9F0', '#1F6FE5', '#0B3F94'] },
+  dark: { bg: '#0A0F18', bd: '#1B2940', tx: '#EEF4FF', t2: '#8FA3C2', stops: ['#101B2E', '#0E3466', '#15529F', '#1F6FE5', '#5AA2FF'] }
 };
 
 const hex2rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));

@@ -1,6 +1,6 @@
 {
   "username": "leelavenkat12",
-  "name": "LEELA",
+  "name": "VENKAT",
   "role": "Full Stack Developer",
   "location": "JavaScript \u00b7 C++ \u00b7 React \u00b7 Node.js",
   "about": [
@@ -9,7 +9,7 @@
       "date": "now"
     },
     {
-      "msg": "feat: Daily LeetCode practice in DSA_GRIND",
+      "msg": "feat: Daily LeetCode practice",
       "date": "since April"
     },
     {
@@ -29,13 +29,11 @@
     "CSS",
     "React",
     "Tailwind CSS",
-    "Bootstrap",
     "Node.js",
     "Express",
     "REST API",
     "Authentication",
     "MongoDB",
-    "MySQL",
     "PostgreSQL",
     "Prisma",
     "Git",
@@ -57,22 +55,21 @@
       ]
     },
     {
-      "name": "DSA_GRIND",
-      "url": "https://github.com/leelavenkat12/DSA_GRIND",
-      "desc": "My LeetCode solutions, built up through regular practice.",
-      "language": "DSA",
+      "name": "AssetFlow",
+      "url": "https://github.com/leelavenkat12?tab=repositories&q=asset",
+      "desc": "Asset management project.",
+      "language": "Web",
       "tags": [
-        "LeetCode",
-        "Algorithms"
+        "Full Stack"
       ]
     },
     {
-      "name": "MLH_TEAM",
-      "url": "https://github.com/leelavenkat12/MLH_TEAM",
-      "desc": "Team project repository.",
-      "language": "Team",
+      "name": "Project Management",
+      "url": "https://github.com/leelavenkat12?tab=repositories&q=project",
+      "desc": "Project management application.",
+      "language": "Web",
       "tags": [
-        "Collaboration"
+        "Full Stack"
       ]
     }
   ],
