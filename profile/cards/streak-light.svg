@@ -23,7 +23,6 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x=".75" y=".75" width="1278.5" height="320.5" rx="16" class="bg bd"/>
 <text x="40" y="46" font-size="18" font-weight="700" class="tx">~/streak</text>
 <text x="40" y="78" font-size="12" class="t2">Jan</text>
-<rect x="40" y="177" width="14" height="14" rx="3" class="s0"/>
 <rect x="40" y="194" width="14" height="14" rx="3" class="s0"/>
 <rect x="57" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="57" y="109" width="14" height="14" rx="3" class="s0"/>
@@ -200,7 +199,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="448" y="194" width="14" height="14" rx="3" class="s0"/>
 <rect x="465" y="92" width="14" height="14" rx="3" class="s0"/>
 <rect x="465" y="109" width="14" height="14" rx="3" class="s0"/>
-<rect x="465" y="126" width="14" height="14" rx="3" class="s4"/>
+<rect x="465" y="126" width="14" height="14" rx="3" class="s3"/>
 <rect x="465" y="143" width="14" height="14" rx="3" class="s6"/>
 <rect x="465" y="160" width="14" height="14" rx="3" class="s3"/>
 <rect x="465" y="177" width="14" height="14" rx="3" class="s3"/>
@@ -217,7 +216,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="499" y="109" width="14" height="14" rx="3" class="s0"/>
 <rect x="499" y="126" width="14" height="14" rx="3" class="s0"/>
 <rect x="499" y="143" width="14" height="14" rx="3" class="s3"/>
-<rect x="499" y="160" width="14" height="14" rx="3" class="s4"/>
+<rect x="499" y="160" width="14" height="14" rx="3" class="s3"/>
 <rect x="499" y="177" width="14" height="14" rx="3" class="s1"/>
 <rect x="499" y="194" width="14" height="14" rx="3" class="s3"/>
 <rect x="516" y="92" width="14" height="14" rx="3" class="s4"/>
@@ -250,7 +249,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="567" y="177" width="14" height="14" rx="3" class="s1"/>
 <rect x="567" y="194" width="14" height="14" rx="3" class="s1"/>
 <rect x="584" y="92" width="14" height="14" rx="3" class="s1"/>
-<rect x="584" y="109" width="14" height="14" rx="3" class="s4"/>
+<rect x="584" y="109" width="14" height="14" rx="3" class="s3"/>
 <rect x="584" y="126" width="14" height="14" rx="3" class="s1"/>
 <rect x="584" y="143" width="14" height="14" rx="3" class="s0"/>
 <rect x="584" y="160" width="14" height="14" rx="3" class="s3"/>
@@ -399,6 +398,7 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="924" y="143" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="160" width="14" height="14" rx="3" class="s0"/>
 <rect x="924" y="177" width="14" height="14" rx="3" class="s6"/>
+<rect x="924" y="194" width="14" height="14" rx="3" class="s1"/>
 <rect x="498" y="142" width="16" height="16" rx="3" class="s5 pop d40" stroke="#0B1526" stroke-width="1.5"/>
 <rect x="498" y="159" width="16" height="16" rx="3" class="s5 pop d49" stroke="#0B1526" stroke-width="1.5"/>
 <rect x="498" y="176" width="16" height="16" rx="3" class="s5 pop d58" stroke="#0B1526" stroke-width="1.5"/>
@@ -416,12 +416,12 @@ text{font-family:JB,"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
 <rect x="883" y="230" width="14" height="14" rx="3" class="s6"/>
 <text x="909" y="241" font-size="12" class="t2">More</text>
 <text x="40" y="241" font-size="12" class="t2">outlined squares = longest streak</text>
-<text x="990" y="98" font-size="34" font-weight="700" class="ac fade d16">313</text>
+<text x="990" y="98" font-size="34" font-weight="700" class="ac fade d16">317</text>
 <text x="990" y="122" font-size="14" class="tx fade d16">total contributions</text>
 <text x="990" y="141" font-size="12" class="t2 fade d16">last 12 months</text>
-<text x="990" y="174" font-size="34" font-weight="700" class="ac fade d24">1</text>
+<text x="990" y="174" font-size="34" font-weight="700" class="ac fade d24">2</text>
 <text x="990" y="198" font-size="14" class="tx fade d24">current streak (days)</text>
-<text x="990" y="217" font-size="12" class="t2 fade d24">Jan 1, 2027 - Jan 1, 2027</text>
+<text x="990" y="217" font-size="12" class="t2 fade d24">Jan 1, 2027 - Jan 2, 2027</text>
 <text x="990" y="250" font-size="34" font-weight="700" class="ac fade d32">9</text>
 <text x="990" y="274" font-size="14" class="tx fade d32">longest streak (days)</text>
 <text x="990" y="293" font-size="12" class="t2 fade d32">Jul 8, 2026 - Jul 16, 2026</text>
